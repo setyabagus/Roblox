@@ -92,8 +92,6 @@ rs.RenderStepped:Connect(function()
 	local s = uptime%60
 
 	_G["c3"].Text = string.format([[<b>FPS:</b> %d
-<b>Ping:</b> %s
-<b>Memory Total:</b> %d MB
-<b>Uptime:</b> %02d:%02d:%02d]],
+<b>Ping:</b> %s]],
 		currentFPS, ping, memTotal, memLua, parts, players, _G["f6"], _G["g7"], _G["h8"], h, m, s)
 end)
